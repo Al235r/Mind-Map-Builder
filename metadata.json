@@ -1,0 +1,5 @@
+{
+  "name": "Knowledge Graph Builder",
+  "description": "Transforms text into interactive hierarchical graphs and cladograms using LLM.",
+  "requestFramePermissions": []
+}
